@@ -1,0 +1,156 @@
+.side {
+    min-height: 100vh;
+    width: 288px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    position: fixed;
+}
+
+.headerlogo {
+    padding: 25px 70px;
+    border: 1px solid white;
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    color: white;
+}
+
+nav {
+    height: 80vh;
+    width: 100%;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    position: relative;
+    top: 25px;
+}
+
+.link {
+    height: 65px;
+    width: 250px;
+    border: none;
+    text-decoration: none;
+    background-color: transparent;
+}
+
+.link>.list {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.6s ease-in-out, color 0.2s ease;
+}
+
+.icons {
+    font-size: 25px;
+    font-weight: 800;
+    display: none;
+    color: white;
+}
+
+.tag {
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 800;
+    color: white;
+}
+
+.link:hover .list {
+    background-color: white;
+}
+
+.link:hover .tag {
+    color: black;
+}
+
+@media (min-width: 425px) and (max-width: 525px) {
+    .side {
+        min-height: 100vh;
+        width: 188px;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+
+    .tag {
+        font-size: 20px;
+        text-transform: uppercase;
+        font-weight: 800;
+        color: white;
+        display: none;
+    }
+
+    .link {
+        height: 65px;
+        width: 100%;
+        border: none;
+        text-decoration: none;
+    }
+
+    .link:hover .list {
+        background-color: white;
+        width: 100%;
+    }
+
+    .link:hover .icons {
+        color: black;
+    }
+
+    .icons {
+        font-size: 25px;
+        font-weight: 800;
+        display: block;
+        position: relative;
+        left: 5%;
+    }
+}
+
+@media (min-width: 325px) and (max-width: 425px) {
+    .side {
+        min-height: 100vh;
+        width: 88px;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+
+    .tag {
+        font-size: 20px;
+        text-transform: uppercase;
+        font-weight: 800;
+        color: white;
+        display: none;
+    }
+
+    .link {
+        width: 100%;
+        border: none;
+        text-decoration: none;
+    }
+
+    .link:hover .list {
+        background-color: white;
+        width: 100%;
+    }
+
+    .link:hover .icons {
+        color: black;
+    }
+
+    .icons {
+        font-size: 25px;
+        font-weight: 800;
+        display: block;
+        position: relative;
+    }
+}

@@ -1,0 +1,522 @@
+/* Enhanced Creative Profile Page Styles */
+
+.profile-page {
+  max-width: 1200px;
+  width: calc(100vw - 288px);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.profile-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+  z-index: 1;
+}
+
+.profile-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  height: calc(100vh - 120px);
+  width: calc(100% - 40px);
+  margin: 20px;
+  border-radius: 24px;
+  display: flex;
+  align-items: stretch;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.profile-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.2);
+}
+
+.profile-section {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.user-info-section {
+  background: linear-gradient(145deg, #f8fafc 0%, #e2e8f0 100%);
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.learning-summary-section {
+  background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
+  padding: 2rem;
+}
+
+/* Profile Picture Container */
+.profile-picture-container {
+  height: 200px;
+  width: 200px;
+  border: 5px solid transparent;
+  background: linear-gradient(45deg, #667eea, #764ba2) border-box;
+  border-radius: 50%;
+  position: relative;
+  margin-bottom: 2rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.3);
+}
+
+.profile-picture-container:hover {
+  transform: scale(1.05) rotate(5deg);
+  box-shadow: 0 20px 45px rgba(102, 126, 234, 0.4);
+}
+
+.profile-picture {
+  position: absolute;
+  height: calc(100% - 10px);
+  width: calc(100% - 10px);
+  top: 5px;
+  left: 5px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.upload-overlay {
+  position: absolute;
+  top: 85%;
+  left: 85%;
+  height: 40px;
+  width: 40px;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.upload-overlay:hover {
+  transform: scale(1.1);
+  background: linear-gradient(45deg, #5a67d8, #6b46c1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.upload-label {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.upload-icon {
+  font-size: 18px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.upload-overlay:hover .upload-icon {
+  transform: rotate(360deg);
+}
+
+.upload-overlay input {
+  display: none;
+}
+
+/* User Details */
+.user-details {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  text-align: center;
+  gap: 1rem;
+}
+
+.user-name {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+.user-name:hover {
+  transform: scale(1.05);
+}
+
+.user-username {
+  font-size: 1.2rem;
+  color: #6b7280;
+  margin: 0;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.user-email {
+  font-size: 1rem;
+  color: #9ca3af;
+  margin: 0;
+  opacity: 0.7;
+}
+
+/* Bio Section */
+.bio-section {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 1.5rem;
+}
+
+.bio-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #374151;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.bio-text {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1rem;
+  border-radius: 12px;
+  border-left: 4px solid #667eea;
+}
+
+.edit-bio-btn {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  border: none;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.edit-bio-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.bio-textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+  min-height: 120px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.bio-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.bio-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.save-btn, .cancel-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  flex: 1;
+}
+
+.save-btn {
+  background: linear-gradient(45deg, #10b981, #059669);
+  color: white;
+  box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+}
+
+.cancel-btn {
+  background: linear-gradient(45deg, #f3f4f6, #e5e7eb);
+  color: #6b7280;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cancel-btn:hover {
+  background: linear-gradient(45deg, #e5e7eb, #d1d5db);
+  transform: translateY(-2px);
+}
+
+/* Learning Summary Section */
+.section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transition: all 0.4s ease;
+}
+
+.stat-card:hover::before {
+  left: 0;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px) rotate(2deg);
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.stat-card:nth-child(even):hover {
+  transform: translateY(-10px) rotate(-2deg);
+}
+
+.stat-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover .stat-icon {
+  transform: scale(1.2) rotate(360deg);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin: 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .profile-page {
+    width: calc(100vw - 60px);
+  }
+  
+  .profile-container {
+    flex-direction: column;
+    height: auto;
+    min-height: calc(100vh - 120px);
+  }
+  
+  .profile-section {
+    width: 100%;
+    min-height: 50vh;
+  }
+  
+  .user-info-section {
+    border-right: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-page {
+    width: 100vw;
+  }
+  
+  .profile-container {
+    margin: 10px;
+    width: calc(100% - 20px);
+    border-radius: 16px;
+  }
+  
+  .profile-section {
+    padding: 1.5rem;
+  }
+  
+  .profile-picture-container {
+    height: 150px;
+    width: 150px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .user-name {
+    font-size: 2rem;
+  }
+  
+  .user-username {
+    font-size: 1.1rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .stat-icon {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .stat-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .profile-picture-container {
+    height: 120px;
+    width: 120px;
+  }
+  
+  .user-name {
+    font-size: 1.8rem;
+  }
+  
+  .bio-actions {
+    flex-direction: column;
+  }
+  
+  .upload-overlay {
+    height: 35px;
+    width: 35px;
+  }
+  
+  .upload-icon {
+    font-size: 16px;
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Apply animations */
+.profile-section {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.user-info-section {
+  animation-delay: 0.1s;
+}
+
+.learning-summary-section {
+  animation-delay: 0.3s;
+}
+
+.stat-card:nth-child(1) { animation-delay: 0.4s; }
+.stat-card:nth-child(2) { animation-delay: 0.5s; }
+.stat-card:nth-child(3) { animation-delay: 0.6s; }
+.stat-card:nth-child(4) { animation-delay: 0.7s; }

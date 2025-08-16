@@ -1,0 +1,76 @@
+.continuing{
+    height: 80%;
+    width:45%;
+    border: 1px solid rgba(255, 165, 0,1);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    background-color: rgba(255, 165, 0,0.55);
+    transition: all 0.8s;
+    border-radius: 25px;
+}
+.continuing:hover{
+    box-shadow: 15px 15px 25px rgba(0, 0, 0, 0.3);
+}
+.continuename{
+    height:35%;
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+}
+.continuename .continuecimage{
+    height:75px;
+    width:100px;
+    background-color: rgba(255, 165, 0,0.75);
+    border-radius: 15px;
+    position: relative;
+   box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+.continuename .continuecimage img{
+    position: absolute;
+    top:0px;
+    left:0px;
+    height: 100%;
+    width: 100%;
+}
+.continuename h1{
+    font-size: 20px;
+    color: black;
+    text-transform: uppercase;
+}
+.continueprogressbar{
+    height: 25px;
+    width:250px;
+    background-color: red;
+    border: 1px solid black;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.continueprogressbar p{
+    display: none;
+}
+.continuing:hover p{
+    display: inline;
+    font-size: 25px;
+    font-weight: 800;
+}
+.continueresume{
+    height: 35px;
+    width:50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: transparent;
+}
+.resume-icon{
+    font-size: 25px;
+}
+.btn-resume{
+    font-size: 15px;
+}

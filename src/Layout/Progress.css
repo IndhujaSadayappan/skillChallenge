@@ -1,0 +1,222 @@
+.pro-page{
+    min-height: 100vh;
+    width:calc(100vw - 300px);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.profilepage{
+    position: relative;
+    top:4px;
+}
+.content-container {
+    position: relative;
+    left: 288px;
+    width: calc(100vw - 300px);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(191deg, #FFF 5%, #2baefff5 100%);;
+}
+.progress-div{
+    height: 100%;
+    width: 100%;
+    max-width: 1200px;
+}
+.progress-container{
+    height: calc(100vh - 100px);
+    border: 1px solid black;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.continue-cour{
+    height: 100%;
+    width:65%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid black;
+}
+.recently{
+    height: 50%;
+    width:100%;
+}
+.continue-learn{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.continue-learn h1{
+    position: relative;
+    left:10px;
+}
+.continue-course{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.user-cont{
+    height: 100%;
+    width:35%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    position: relative;
+}
+.recommended-cour{
+    height: 50%;
+    width:100%;
+    border: 1px solid black;
+}
+.user-detail{
+    height: 35%;
+    width:100%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    top:0%;
+}
+.total-course{
+    height: 65%;
+    width: 100%;
+    position: absolute;
+    bottom: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.name-profileimg{
+    height: 50%;
+    width: 90%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+}
+.imgofuser{
+    position: relative;
+    left:0%;
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    background-color: black;
+}
+.imgofuser::before{
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    border-top:5px solid red;
+    content: "";
+    top: -10%;
+    left: -9%;
+    border-radius: 50%;
+    animation-name: rotating;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes rotating {
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+.nameofuser{
+    font-size: 25px;
+}
+.streak{
+    height: 35%;
+    width: 90%;
+    background-color: gainsboro;
+    bottom:0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.streak-main,.marks{
+    height: 100%;
+    width:50%;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.tcourse,.tmodule{
+    height: 45%;
+    width:90%;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgba(221, 160, 221,0.6);
+}
+.streak-icon{
+    font-size: 50px;
+    color: orangered;
+}
+.count{
+    font-size: 25px;
+    position: relative;
+    top:10px;
+    font-weight: 1000;
+}
+.marks-displayed{
+    height:75%;
+    width:95%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-direction: column;
+}
+.highest{
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+.score{
+    font-size: 25px;
+    font-weight: 800;
+}
+.tcourse::before,.tmodule::before{
+    content: "";
+    position: absolute;
+    top:-35%;
+    left:-25%;
+    height:125px;
+    width:125px;
+    border-radius: 50%;
+    border: 35px solid rgba(221, 160, 221,0.555);
+    transition: all 2s ease-in-out;
+    filter: blur(5px);
+}
+.tcourse:hover::before,.tmodule:hover::before{
+    transform: translate(200%,30%);
+    border: 35px solid rgba(221, 160, 221,1);
+    filter: blur(0px);
+}
+.tcourse .no-of-course,.tmodule .no-of-course{
+    font-size: 50px;
+    font-weight: 1000;
+    z-index: 1;
+}
+.total-module,.total-course{
+    font-size: 28px;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
