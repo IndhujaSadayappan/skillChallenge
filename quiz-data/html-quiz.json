@@ -1,0 +1,17 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "category": "HTML",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What does HTML stand for?",
+      "correct_answer": "HyperText Markup Language",
+      "incorrect_answers": [
+        "Home Tool Markup Language",
+        "Hyperlinks and Text Markup Language",
+        "HighText Machine Language"
+      ]
+    }
+  ]
+}
